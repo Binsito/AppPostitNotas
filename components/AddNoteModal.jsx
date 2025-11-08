@@ -90,7 +90,7 @@ const styles = StyleSheet.create({
       justifyContent: 'space-between'
     },
     cancelButton: {
-      backgroundColor: '#ccc',
+      backgroundColor: '#ff0000ff',
       padding: 10,
       borderRadius:5,
       flex:1,
@@ -99,7 +99,7 @@ const styles = StyleSheet.create({
     },
     cancelButtonText: {
       fontSize:16,
-      color:'#00000000'
+      color:'rgba(255, 255, 255, 1)'
     },
      saveButton: {
       backgroundColor: '#007bff',

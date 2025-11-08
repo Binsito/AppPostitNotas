@@ -4,7 +4,7 @@ const RootLayout = () => {
   return <Stack 
     screenOptions={{
       headerStyle : {
-        backgroundColor: '#ff8c00'
+        backgroundColor: '#3f3d3bff'
       },
       headerTintColor: '#fff',
       headerTitleStyle : {
@@ -18,7 +18,7 @@ const RootLayout = () => {
       }
     }}
   >
-    <Stack.Screen name='index' options={{ title: 'Home'}} />
+    <Stack.Screen name='index' options={{ title: 'Inicio'}} />
     <Stack.Screen name='notes' options={{headerTitle: 'Notas'}} />
   </Stack>;
 }

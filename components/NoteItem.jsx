@@ -15,7 +15,11 @@ const styles = StyleSheet.create({
       backgroundColor: '#c4c2c2ff',
       padding:15,
       borderRadius:5,
-      marginVertical:5
+      marginVertical:5,
+      borderBlockColor: '#00000029',
+      borderWidth: 3,
+      borderStyle: 'solid',
+
     },
     noteText: {
       fontSize:18

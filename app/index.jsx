@@ -8,8 +8,8 @@ const HomeScreen = () => {
 
   return (
     <View style={styles.container} >
+      <Text style={styles.titulo}>Aplicacion de notas</Text>
       <Image source={PostitImage} style={styles.image} />
-      <Text style={styles.titulo}>Bienvenidos a Nuestra Super Aplicación</Text>
       <Text style={styles.subtitulo}>Captura tus notas en cualquie lugar y en cualquier momento</Text>
       <TouchableOpacity
         style={styles.button}
